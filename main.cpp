@@ -7,6 +7,7 @@ sum+=(float)numbers[1];}
 return sum/size;
 }
 
+
 int main() {
 int n;
 cin >> n;
