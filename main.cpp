@@ -66,7 +66,7 @@ int reverserec(int arr[], int start, int end) {
 
 
 int main() {
-    /*//Problem1
+    //Problem1
 
     int a,sum=0;
     cin >> a;
@@ -228,9 +228,9 @@ cout <<"Average number is: "<< avgNum(the_numbers, n);
     //Problem11
     int nums, target;
     cin >> nums;
-    int arr[nums];
+    int arr1[nums];
     for(int i = 0; i < nums; i++) {
-        cin >> arr[i];
+        cin >> arr1[i];
     }
     cin >> target;
     bool result= false;
@@ -246,7 +246,7 @@ cout <<"Average number is: "<< avgNum(the_numbers, n);
 
     }
     if(! result) {cout<<"No solution"<<endl;}
-*/
+
 
     //Problem12
     int equal;
@@ -272,4 +272,3 @@ cout <<"Average number is: "<< avgNum(the_numbers, n);
 
 
 }
-
